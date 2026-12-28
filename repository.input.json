@@ -1,0 +1,17 @@
+{
+  "repository": {
+    "id": "io.github.sarthakpan.yesmusic-apps",
+    "name": "sarthakpan's Tizen apps",
+    "maintainer": "sarthakpan",
+    "homepage": "https://github.com/sarthakpan/yesmusic-apps"
+  },
+  "providers": [
+    {
+      "id": "yesmusic",
+      "category": "media",
+      "url": "sarthakpan/YesMusic",
+      "displayName": "YesMusic",
+      "source_url": "https://github.com/sarthakpan/YesMusic"
+    }
+  ]
+}
